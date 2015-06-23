@@ -1,6 +1,6 @@
 #Estrutura Básica do REPOX
 - - - 
-!**Atenção!**
+**Atenção!**
 A informação aqui contida pode estar desatualizada.
 
 ###Repox Structure  
