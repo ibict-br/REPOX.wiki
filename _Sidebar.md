@@ -1,6 +1,6 @@
 Em português:
 - [Home](https://github.com/ibict-br/REPOX/wiki) 
-- [Estrutura do REPOX](https://github.com/ibict-br/REPOX/wiki/Estrutura-do-REPOX-%28english%29)
+- [Estrutura do REPOX](https://github.com/ibict-br/REPOX/wiki/Estrutura-do-REPOX)
 
 Em Inglês:
 - [Setup em 14 passos](https://github.com/ibict-br/REPOX/wiki/Setup-em-14-passos-%28english%29)
