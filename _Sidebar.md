@@ -1,6 +1,6 @@
 - [Home](https://github.com/europeana/REPOX/wiki) 
 - [5 minutes setup](https://github.com/europeana/REPOX/wiki/5-minutes-setup)
-- [Configuration files](https://github.com/europeana/REPOX/wiki/Using-configuration-files) 
+- [Estrutura do REPOX](https://github.com/ibict-br/REPOX/wiki/Estrutura-do-REPOX-%28english%29) 
 - [Building](https://github.com/europeana/REPOX/wiki/Building) 
 - [Accessing available services](https://github.com/europeana/REPOX/wiki/Accessing-available-services)
 - [Using Swagger UI](https://github.com/europeana/REPOX/wiki/Using-Swagger-UI)
