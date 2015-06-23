@@ -1,4 +1,4 @@
-- [Home](https://github.com/europeana/REPOX/wiki) 
+- [Home](https://github.com/ibict-br/REPOX/wiki) 
 - [5 minutes setup](https://github.com/europeana/REPOX/wiki/5-minutes-setup)
 - [Estrutura do REPOX](https://github.com/ibict-br/REPOX/wiki/Estrutura-do-REPOX-%28english%29) 
 - [Building](https://github.com/europeana/REPOX/wiki/Building) 
