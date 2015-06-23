@@ -1,6 +1,6 @@
 - [Home](https://github.com/ibict-br/REPOX/wiki) 
 - [Estrutura do REPOX](https://github.com/ibict-br/REPOX/wiki/Estrutura-do-REPOX-%28english%29)
-- [Setup em 13 passos](https://github.com/ibict-br/REPOX/wiki/5-minutes-setup)
+- [Setup em 14 passos](https://github.com/ibict-br/REPOX/wiki/Setup-em-14-passos)
 - [Building](https://github.com/ibict-br/REPOX/wiki/Building-%28english%29) 
 - [Accessing available services](https://github.com/europeana/REPOX/wiki/Accessing-available-services)
 - [Using Swagger UI](https://github.com/ibict-br/REPOX/wiki/Using-Swagger-UI)
