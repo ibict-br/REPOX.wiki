@@ -5,4 +5,4 @@ A informação aqui contida pode estar desatualizada.
 
 ###Repox Structure  
 
-![Repox Structure](https://github.com/europeana/REPOX/blob/master/resources/src/main/resources/repox-images/RepoxStructure.jpg)
+![Repox](https://github.com/europeana/REPOX/blob/master/resources/src/main/resources/repox-images/RepoxStructure.jpg)
