@@ -9,7 +9,8 @@ Surgiram as seguintes demandas que necessitaram de tratamento específico:
 
 Por coletar de diversas fontes o REPOX a habilidade de identificar, converter e reportar caracteres que não estejam em conformidade com o padrão UTF-8 se mostrou necessário. Primeiramente identificar, não simplesmente existem caracteres não conformes com as regras de formação do UTF-8, mas também existem aqueles casos onde o código é valido, mas o valor não está mapeada a um sinal gráfico. Com o erro identificado é necessário converter a codificação a um caractere coringa: "�". Finalmente é necessário reportar isso, para que o erro seja tratado na fonte.
 
-No código original (resultado do *fork*) foi adicionado tratamento para codificações na janela entre U+100000 E U+10FFFD. Resultado do sítio da [unicode](fonte: http://www.unicode.org/charts/PDF/U100000.pdf)
+No código original (resultado do *fork*) foi adicionado tratamento para codificações na janela entre U+100000 E U+10FFFD. Resultado do sítio da [unicode](fonte: http://www.unicode.org/charts/PDF/U100000.pdf):
+
 
     Supplementary Private Use Area-B
     Range: 100000-10FFFD
@@ -21,4 +22,11 @@ No código original (resultado do *fork*) foi adicionado tratamento para codific
     See http://www.unicode.org/charts/PDF/U10FF80.pdf
 
 
+Tendo em vista esses ranges o filtro por caracteres não UTF-8 e caracteres UTF-8 mas sem mapeamento ficou da forma abaixo, conforme consta na classe pt.utl.ist.util.XmlUtil:
+
+    if ( ((codePoint >= 0x20)   && (codePoint <= 0xD7FF))  ||
+       ((codePoint >= 0xE000) && (codePoint <= 0xFFFD))  ||
+       ( codePoint <= 0x20    &&
+       ( codePoint == 0x9 || codePoint == 0xA || codePoint == 0xD ) ) //HT, LF, CR
+    )
 
