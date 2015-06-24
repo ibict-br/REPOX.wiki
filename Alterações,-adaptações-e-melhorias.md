@@ -11,12 +11,14 @@ Por coletar de diversas fontes o REPOX a habilidade de identificar, converter e 
 
 No código original (resultado do *fork*) foi adicionado tratamento para codificações na janela entre U+100000 E U+10FFFD. Resultado do sítio da [unicode](fonte: http://www.unicode.org/charts/PDF/U100000.pdf)
 
-   Supplementary Private Use Area-B
-   Range: 100000-10FFFD
-   The Supplementary Private Use Area-B block encompasses the entire range of Plane 16.
-   The range U+100000..U+10FFFD is entirely designated for private use. The last two code points on the plane, U+10FFFE..U+10FFFF, are designated noncharacters.
-   Consequently, no character code charts or names lists are provided for the majority of this block, except that a chart and names list are provided for the last 128 code points, to show the location of the noncharacters.
-   See http://www.unicode.org/charts/PDF/U10FF80.pdf
+    Supplementary Private Use Area-B
+    Range: 100000-10FFFD
+    The Supplementary Private Use Area-B block encompasses the entire range of Plane 16.
+    The range U+100000..U+10FFFD is entirely designated for private use.
+    The last two code points on the plane, U+10FFFE..U+10FFFF, are designated noncharacters.
+    Consequently, no character code charts or names lists are provided for the majority of this block,
+    except that a chart and names list are provided for the last 128 code points, to show the location of the noncharacters.
+    See http://www.unicode.org/charts/PDF/U10FF80.pdf
 
 
 
