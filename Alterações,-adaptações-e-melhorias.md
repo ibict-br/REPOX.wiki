@@ -7,7 +7,7 @@ Surgiram as seguintes demandas que necessitaram de tratamento específico:
 
 ##Padronização do conteúdo ao UTF-8.
 
-Por coletar de diversas fontes o REPOX a habilidade de identificar, converter e reportar caracteres que não estejam em conformidade com o padrão UTF-8 se mostrou necessário. Primeiramente identificar, não simplesmente existem caracteres não conformes com as regras de formação do UTF-8, mas também existem aqueles casos onde o código é valido, mas o valor não está mapeada a um sinal gráfico. Com o erro identificado é necessário converter a codificação a um caractere coringa: "�". Finalmente é necessário reportar isso, para que o erro seja tratado na fonte.
+Por coletar de diversas fontes o REPOX a habilidade de identificar, converter e reportar caracteres que não estejam em conformidade com o padrão UTF-8 se mostrou necessário. Primeiramente identificar, não simplesmente existem caracteres não conformes com as regras de formação do UTF-8, mas também existem aqueles casos onde o código é valido, mas o valor não está mapeada a um sinal gráfico. Com o erro identificado é necessário converter a codificação a um caractere curinga: "�". Finalmente é necessário reportar isso, para que o erro seja tratado na fonte.
 
 No código original (resultado do *fork*) foi adicionado tratamento para codificações na janela entre U+100000 E U+10FFFD. Resultado do sítio da [unicode](fonte: http://www.unicode.org/charts/PDF/U100000.pdf):
 
