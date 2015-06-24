@@ -9,44 +9,11 @@ Surgiram as seguintes demandas que necessitaram de tratamento específico:
 
 Por coletar de diversas fontes o REPOX a habilidade de identificar, converter e reportar caracteres que não estejam em conformidade com o padrão UTF-8 se mostrou necessário. Primeiramente identificar, não simplesmente existem caracteres não conformes com as regras de formação do UTF-8, mas também existem aqueles casos onde o código é valido, mas o valor não está mapeada a um sinal gráfico. Com o erro identificado é necessário converter a codificação a um caractere coringa: "�". Finalmente é necessário reportar isso, para que o erro seja tratado na fonte.
 
+No código original (resultado do *fork*) foi adicionado tratamento para codificações na janela entre U+100000 E U+10FFFD. Resultado do sítio da [unicode](fonte: http://www.unicode.org/charts/PDF/U100000.pdf)
 
-==Description==
-The design of UTF-8 can be seen in this table of the scheme as originally proposed by Dave Prosser and subsequently modified by Ken Thompson (the <code>x</code> characters are replaced by the bits of the code point):
-
-{| class="wikitable"
-|-
-!Bits of<br>code point!!First<br>code point!!Last<br>code point!!Bytes in<br>sequence!!Byte 1!!Byte 2!!Byte 3!!Byte 4!!Byte 5!!Byte 6
-|-
-!&nbsp;&nbsp;7
-|U+0000||U+007F
-|style="text-align: center;" |1
-|<code>0xxxxxxx</code>
-|-
-!11
-|U+0080||U+07FF
-|style="text-align: center;" |2
-|<code>110xxxxx</code>||<code>10xxxxxx</code>
-|-
-!16
-|U+0800||U+FFFF
-|style="text-align: center;" |3
-|<code>1110xxxx</code>||<code>10xxxxxx</code>||<code>10xxxxxx</code>
-|-
-!21
-|U+10000||U+1FFFFF
-|style="text-align: center;" |4
-|<code>11110xxx</code>||<code>10xxxxxx</code>||<code>10xxxxxx</code>||<code>10xxxxxx</code>
-|-
-!26
-|U+200000||U+3FFFFFF
-|style="text-align: center;" |5
-|<code>111110xx</code>||<code>10xxxxxx</code>||<code>10xxxxxx</code>||<code>10xxxxxx</code>||<code>10xxxxxx</code>
-|-
-!31
-|U+4000000||U+7FFFFFFF
-|style="text-align: center;" |6
-|<code>1111110x</code>||<code>10xxxxxx</code>||<code>10xxxxxx</code>||<code>10xxxxxx</code>||<code>10xxxxxx</code>||<code>10xxxxxx</code>
-|}
+    Supplementary Private Use Area-B
+    Range: 100000-10FFFD
+    The Supplementary Private Use Area-B block encompasses the entire range of Plane 16. The range U+100000..U+10FFFD is entirely designated for private use. The last two code points on the plane, U+10FFFE..U+10FFFF, are designated noncharacters. Consequently, no character code charts or names lists are provided for the majority of this block, except that a chart and names list are provided for the last 128 code points, to show the location of the noncharacters. See http://www.unicode.org/charts/PDF/U10FF80.pdf
 
 
 
