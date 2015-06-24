@@ -24,7 +24,7 @@ No código original (resultado do *fork*) foi adicionado tratamento para codific
 
 Tendo em vista esses ranges o filtro por caracteres não UTF-8 e caracteres UTF-8 mas sem mapeamento ficou da forma abaixo, conforme consta na classe pt.utl.ist.util.XmlUtil:
 
-    if ( ((codePoint >= 0x20)   && (codePoint <= 0xD7FF))  ||
+    if ( ((codePoint >= 0x20) && (codePoint <= 0xD7FF))  ||
        ((codePoint >= 0xE000) && (codePoint <= 0xFFFD))  ||
        ( codePoint <= 0x20    &&
        ( codePoint == 0x9 || codePoint == 0xA || codePoint == 0xD ) ) //HT, LF, CR
