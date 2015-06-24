@@ -4,5 +4,5 @@ O **REPOX** (*Data Aggregation and Interoperability Manager*) é uma framework p
 
 Com toda a dinamicidade e intensidade que a informação é criada, alterada e distribuída o sincronismo de dados se tornou essencial nos projetos modernos. É uma questão estratégica ter a consciência situacional, distribuir a informação com qualidade enriquecendo o ensino e o processo do conhecimento.
  
-É uma das principais ferramentas do mercado em coleta e disseminação de metadados, com o grande diferencial de ser open source, isto é, permite ao IBICT fazer suas melhorias e ao final contribuir com um software mais maduro e robusto.
+É uma das principais ferramentas do mercado em coleta e disseminação de metadados, com o grande diferencial de ser open source, isto é, permite ao [IBICT](http://www.ibict.br/) fazer suas melhorias e ao final contribuir com um software mais maduro e robusto.
 ***
