@@ -30,4 +30,10 @@ Tendo em vista esses ranges o filtro por caracteres não UTF-8 e caracteres UTF-
        ( codePoint == 0x9 || codePoint == 0xA || codePoint == 0xD ) ) //HT, LF, CR
     )
 
-Além do tratamento feito analisando o byte code `Unicode code point`
+Além do tratamento feito analisando o código do `Unicode code point` também é feita uma conversão através do `CharsetDecoder`, classe desenhada para lidar com os diferentes detalhes do processo de decodificação. Também disponibiliza implementação para tratamento de erros e diferentes [*charsets*](http://docs.oracle.com/javase/7/docs/api/java/nio/charset/CharsetDecoder.html).
+
+##Reporte de eventos
+
+Uma vez o erro identificado é necessário o reportar, tornando possível, mesmo com o evento remediado ou tratado, aos operadores do sistema tomarem as medidas suficientes para acionar os atores na origem.
+
+O erro de codificação não é o único erro informado, mas todos aqueles que são essenciais para a integração entre os nós do Harvesting.
