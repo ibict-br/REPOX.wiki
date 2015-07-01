@@ -52,8 +52,12 @@ Ao criar o evento são passados os parâmetros:
    Esse evento nunca será NULL ou vazio.
    Para novas codificações, e afim de identificar mais facilmente os eventos de *report* o texto `IRT_EV_` é pré apendado antes do nome da constante do evento. Atualmente os seguintes eventos são identificados e reportados:
 
-	public final static String IRT_EV_WRONG_UTF_CODE       = "non UTF-8 character identified";
-	public final static String IRT_EV_MAX_RETRIES_EXCEEDED = "max number of retries exceeded";
-	public final static String IRT_EV_GENERIC_ERROR        = "error returned by the server";
-	public final static String IRT_EV_PAGE_NOT_FOUND       = "the requested page was not found";
+	public final static String IRT_EV_WRONG_UTF_CODE       =
+  	   "non UTF-8 character identified";
+	public final static String IRT_EV_MAX_RETRIES_EXCEEDED = 
+	   "max number of retries exceeded";
+	public final static String IRT_EV_GENERIC_ERROR        =
+	   "error returned by the server";
+	public final static String IRT_EV_PAGE_NOT_FOUND       = 
+	   "the requested page was not found";
 
