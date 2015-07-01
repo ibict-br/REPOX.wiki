@@ -37,3 +37,23 @@ Além do tratamento feito analisando o código do `Unicode code point` também �
 Uma vez o erro identificado é necessário o reportar, tornando possível, mesmo com o evento remediado ou tratado, aos operadores do sistema tomarem as medidas suficientes para acionar os atores na origem.
 
 O erro de codificação não é o único erro informado, mas todos aqueles que são essenciais para a integração entre os nós do Harvesting.
+
+Ao criar o evento são passados os parâmetros:
+- evento
+- url
+- identificador
+- especificação
+- ação tomada
+- detalhamento
+
+#Evento
+
+   O evento define o acontecimento, algo que foi especificado como item de *report*. Não se limita apenas a retratar os os erros de conversão de caracteres.
+   Esse evento nunca será NULL ou vazio.
+   Para novas codificações, e afim de identificar mais facilmente os eventos de *report* o texto `IRT_EV_` é pré apendado antes do nome da constante do evento. Atualmente os seguintes eventos são identificados e reportados:
+
+	public final static String IRT_EV_WRONG_UTF_CODE       = "non UTF-8 character identified";
+	public final static String IRT_EV_MAX_RETRIES_EXCEEDED = "max number of retries exceeded";
+	public final static String IRT_EV_GENERIC_ERROR        = "error returned by the server";
+	public final static String IRT_EV_PAGE_NOT_FOUND       = "the requested page was not found";
+
