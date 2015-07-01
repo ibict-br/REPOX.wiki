@@ -116,3 +116,30 @@ Ao criar o evento são passados os parâmetros:
 - dc.description.action
 - dc.description.details
 
+A chamada do report é feita através de métodos estáticos. Exemplo de chamada:
+
+
+            IntegrationReport.Report(
+				IntegrationReport.IRT_EV_GENERIC_ERROR,
+				sourceUrl,
+				"",
+				"",
+				IntegrationReport.IRTACT_HARVESTING_ABORTED,
+				item.getFirstChild().getTextContent() );
+
+##Escrita de logs de report
+
+   Novos arquivos de log são criados utilizando o framework Log4J, os arquivos serão criados na virada do dia ou quando o servidor é reiniciado. Conforme necessidade de melhor identificação dos campos um header é pré apendado nos arquivos, contendo os parâmetros acima relatados, sendo eles: 
+
+    dc.date.occurrence, id, collection, dc.description.report dc.identifier.oai dc.description.action dc.description.details
+
+
+##Alterações Periféricas
+
+   Para chegar no resultado esperado algumas implementações periféricas foram feitas:
+
+###Criação de exceções
+
+   Criação da classe `WrongUTFCodingException` para não contaminar partes do código onde o report não faz parte. Essa exceção é jogada para a chamadora, onde, atualmente, é tratada pela `HarvesterVerb`. Mais especificamente no método harvest(url).
+
+   Criação da classe `HeaderPatternLayout`, que herda de `PatternLayout` possibilitando a criação de *headers* nos logs do Log4J, tornando fácil ao utilizador do sistema alterar o cabeçalho conforme suas necessidades.
