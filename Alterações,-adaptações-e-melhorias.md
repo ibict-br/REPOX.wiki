@@ -61,3 +61,58 @@ Ao criar o evento são passados os parâmetros:
 	public final static String IRT_EV_PAGE_NOT_FOUND       = 
 	   "the requested page was not found";
 
+- IRT_EV_WRONG_UTF_CODE
+
+   O evento `IRT_EV_WRONG_UTF_CODE` retrata ocorrências onde um caractere com codificação não UTF-8 foi encontrado.
+
+- IRT_EV_MAX_RETRIES_EXCEEDED
+
+   O evento `IRT_EV_MAX_RETRIES_EXCEEDED` retrata ocorrências onde o número de tentativas de conexão com a fonte é excedido.
+
+- IRT_EV_GENERIC_ERROR
+
+   O evento `IRT_EV_GENERIC_ERROR` retrata ocorrências onde um erro é retornado pelo servidor de origem. Como esse erro pode ser plural, não é possível o mapear de forma exata. Esses eventos são retratados como genéricos.
+
+- IRT_EV_PAGE_NOT_FOUND
+
+   O evento `IRT_EV_PAGE_NOT_FOUND` retrata ocorrências onde o servidor de origem não foi encontrado.
+
+
+###URL
+
+   URL alvo da operação. Caso seja uma operação de Harvesting, por exemplo, terá o endereço do servidor.
+
+###Identificador
+
+   Identificação mais específica do que a URL. Nos casos de resultado de Harvesting será o elemento XML *identifier*.
+
+###Especificação
+
+   Conteúdo do elemento *spec* do resultado do Harvesting. Também, para implementações futuras pode ser utilizado para uma especificação mais detalhada do evento.
+
+###Ação tomada
+
+   Diante do evento adverso, informa a ação que foi tomada pelo sistema. O padrão `IRTACT_` é pré apendado no nome da constante para identificar a ação tomada.
+
+	public final static String IRTACT_UNMET_CHAR_REPLACED = 
+           "non UTF-8 character replaced";
+	public final static String IRTACT_HARVESTING_ABORTED  =
+           "harvest aborted";
+	public final static String IRTACT_RESUME_FROM_FIRST   =
+           "harvest resumed from the first source";
+
+   É importante salientar que as ações tomadas não têm relação de um para um com os eventos. Em teoria qualquer ação pode ser relatada com qualquer evento. Na prática algumas possibilidades não fazem semântica entre si.
+
+###Detalhamento
+
+   Campo detalhando o evento, onde é esperado um texto mais longo e específico. Nos casos de erro de codificação UTF-8 os caracteres errados.
+
+   Para cada um desses parâmetros foi criado um respectivo Dublin Core estendido. Na mesma ordem acima apresentados são os correspondentes:
+
+- dc.date.occurrence
+- id
+- dc.description.report
+- dc.identifier.oai
+- dc.description.action
+- dc.description.details
+
