@@ -30,3 +30,4 @@ Tendo em vista esses ranges o filtro por caracteres não UTF-8 e caracteres UTF-
        ( codePoint == 0x9 || codePoint == 0xA || codePoint == 0xD ) ) //HT, LF, CR
     )
 
+Além do tratamento feito analisando o byte code `Unicode code point`
