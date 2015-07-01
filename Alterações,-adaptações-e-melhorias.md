@@ -46,7 +46,7 @@ Ao criar o evento são passados os parâmetros:
 - ação tomada
 - detalhamento
 
-#Evento
+###Evento
 
    O evento define o acontecimento, algo que foi especificado como item de *report*. Não se limita apenas a retratar os os erros de conversão de caracteres.
    Esse evento nunca será NULL ou vazio.
